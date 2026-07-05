@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main class="container">
+        <div class="clock-card">
+            <h1 class="title">DIGITAL CLOCK</h1>
+
+            <div class="time">
+                <span id="hours">00</span>
+                <span class="colon">:</span>
+                <span id="minutes">00</span>
+                <span class="colon">:</span>
+                <span id="seconds">00</span>
+            </div>
+
+            <div class="info">
+                <div class="box">
+                    <p class="label">DAY</p>
+                    <h2 id="day">Friday</h2>
+                </div>
+                <div class="box">
+                    <p class="label">DATE</p>
+                    <h2 id="date">26 June 2026</h2>
+                </div>
+                <div class="box">
+                    <p class="label">TIME</p>
+                    <h2 id="ampm">PM</h2>
+                </div>
+                <div class="box">
+                    <p class="label">STATUS</p>
+                    <h2 id="status">LIVE</h2>
+                </div>
+            </div>
+
+            <div class="extra-info">
+                <h2 id="greeting">Good Morning ☀️</h2>
+                <p id="timezone">📍 Local Time</p>
+            </div>
+
+            <div class="weather-card">
+                <h3>🌤️ Weather</h3>
+                <p id="temperature">--°C</p>
+                <p id="city">Loading...</p>
+                <button id="locationBtn" class="location-btn">Use my live location</button>
+            </div>
+
+            <p class="quote">Stay Focused 🚀</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Made with ❤️ by Lucky Sharma</p>
+    </footer>
+
+    <script src="digital.js"></script>
+</body>
+
+</html>
